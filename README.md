@@ -1,6 +1,6 @@
 # 🎬 GifsApp
 
-GifsApp is a modern web application built with **React + TypeScript** that consumes the **Giphy API** to search and display animated GIFs.
+GifsApp is a modern web application built with **React** that consumes the **Giphy API** to search and display animated GIFs.
 
 This project was built as part of my portfolio to demonstrate frontend architecture, API consumption, state management, and UX improvements.
 
